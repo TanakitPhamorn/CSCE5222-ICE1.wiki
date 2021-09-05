@@ -11,7 +11,7 @@ ref: https://github.com/miguelfzafra/Latest-News-Classifier.git
 There are 5 categories of articles which are business, entertainment, politics, sport and tech.
 
 The data shows that the class of all 5 categories are balance.
-![](images/01.png)
+![](https://github.com/TanakitPhamorn/CSCE5222-ICE1/blob/6bbfac47b5e07c322e2ac5961ed3e37ff3440cbc/images/01.png)
 It also shows that the length of the articles are not normally-distributed.
 The average length of articles are around 1500 characters with density of 0.0005.
 
