@@ -31,6 +31,6 @@ For the last file, ICE1.3.ipynb is about web scraping, data preprocessing and mo
 
 ![](https://github.com/TanakitPhamorn/CSCE5222-ICE1/blob/6bbfac47b5e07c322e2ac5961ed3e37ff3440cbc/images/07.png)
 Driven: Google, Uber, and the Battle to Build an Autonomous Car
-The result from the Random Forest Classifier model predicting this article is fell under "Business" category.
-![](https://github.com/TanakitPhamorn/CSCE5222-ICE1/blob/6bbfac47b5e07c322e2ac5961ed3e37ff3440cbc/images/08.png)
 
+![](https://github.com/TanakitPhamorn/CSCE5222-ICE1/blob/6bbfac47b5e07c322e2ac5961ed3e37ff3440cbc/images/08.png)
+**The result from the Random Forest Classifier model predicting this article is fell under "Business" category.**
